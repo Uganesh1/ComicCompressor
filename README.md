@@ -14,13 +14,16 @@ Upload 50 photos, type **2 MB**, and get a verified result. No servers. No uploa
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-b81e8d?style=flat-square)
 ![Privacy](https://img.shields.io/badge/privacy-100%25--local-10b981?style=flat-square)
-![PRs](https://img.shields.io/badge/PRs-welcome-d926a9?style=flat-square)
-<!-- Replace `your-username` below with your real GitHub username -->
-![Visitors](https://komarev.com/ghpvc/?username=uganesh-comic-compressor&label=Visitors&style=flat-square&color=b81e8d)
+![Visitors](https://komarev.com/ghpvc/?username=Uganesh1-comic-compressor&label=Visitors&style=flat-square&color=b81e8d)
+![Stars](https://img.shields.io/github/stars/Uganesh1/ComicCompressor?style=flat-square&color=f59e0b)
+![Forks](https://img.shields.io/github/forks/Uganesh1/ComicCompressor?style=flat-square&color=0d84a3)
 
-[**Live Demo**](https://your-project.vercel.app) · [Report a Bug](../../issues) · [Request a Feature](../../issues)
+### 🌐 [**Live Demo → comiccompressor.vercel.app**](https://comiccompressor.vercel.app/)
+
+[Report a Bug](https://github.com/Uganesh1/ComicCompressor/issues) · [Request a Feature](https://github.com/Uganesh1/ComicCompressor/issues) · [Contribute](#-contributing)
 
 </div>
+
 ---
 
 ## 🌟 What is ComicCompressor?
@@ -30,6 +33,8 @@ Upload 50 photos, type **2 MB**, and get a verified result. No servers. No uploa
 Then it does something most compressors don't: it lets you **verify the quality with your own eyes** using a draggable comparison lens, synced zoom, and an amplified pixel-difference heatmap.
 
 > **Everything runs locally.** Your images never leave your device — not to a server, not to an API, not to storage.
+
+**Try it now:** [comiccompressor.vercel.app](https://comiccompressor.vercel.app/) — no install, no sign-up.
 
 **Perfect for:** portfolio uploads, email attachments, form size limits, CMS media libraries, e-commerce product photos, and any "your file must be under X MB" situation.
 
@@ -132,8 +137,8 @@ Click **any finished image** to open the lens:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/comic-compressor.git
-cd comic-compressor
+git clone https://github.com/Uganesh1/ComicCompressor.git
+cd ComicCompressor
 
 # 2. Install dependencies
 npm install
@@ -143,6 +148,8 @@ npm run dev
 ```
 
 Open the printed URL — usually **http://localhost:5173** 🎉
+
+> Just want to use it? Skip the install and open the **[live demo](https://comiccompressor.vercel.app/)**.
 
 ### Available scripts
 
@@ -280,12 +287,16 @@ Verify Σ output ≤ target → report honestly
 ## 📁 Project Structure
 
 ```
-comic-compressor/
+ComicCompressor/
 ├── public/
-│   └── cosmic-logo.svg                # Favicon
+│   ├── logo.jpg                       # Logo — README + favicon + app header
+│   └── og-image.png                   # Social / link preview (optional)
 ├── docs/
 │   └── screenshots/                   # README images
-├── logo.png                           # Brand logo (README + assets)
+│       ├── upload.png
+│       ├── configure.png
+│       ├── processing.png
+│       └── lens.png
 ├── index.html                         # Title, meta, favicon
 ├── vite.config.js                     # React + Tailwind v4 plugins
 ├── vercel.json                        # Deployment config
@@ -362,6 +373,8 @@ You can verify all of this in your browser's Network tab: after the page loads, 
 ## ▲ Deploy to Vercel
 
 ComicCompressor is a **static single-page app** — it deploys perfectly on Vercel's free Hobby tier. No serverless functions, no environment variables.
+
+> ✅ **Already live at [comiccompressor.vercel.app](https://comiccompressor.vercel.app/)** — the steps below let you deploy your own fork.
 
 ### Option A — Dashboard (recommended)
 
@@ -497,9 +510,9 @@ Ideas and contributions welcome:
 Contributions, issues, and feature requests are welcome!
 
 ```bash
-# Fork, then:
-git clone https://github.com/your-username/comic-compressor.git
-cd comic-compressor
+# Fork on GitHub, then:
+git clone https://github.com/Uganesh1/ComicCompressor.git
+cd ComicCompressor
 npm install
 git checkout -b feature/my-improvement
 npm run dev
@@ -515,6 +528,8 @@ npm run build
 - Revoke any object URL you create.
 - Update this README if you change behavior, defaults, or shortcuts.
 
+Open issues and PRs at **[github.com/Uganesh1/ComicCompressor](https://github.com/Uganesh1/ComicCompressor)**.
+
 ---
 
 ## 🎨 Branding & Customization
@@ -524,14 +539,14 @@ All brand touchpoints are isolated — easy to fork and rebrand:
 | Asset | Location |
 |---|---|
 | Page title, meta, favicon | `index.html` |
-| Header logo (inline SVG) + wordmark | `src/components/image-compressor/ImageCompressor.jsx` |
+| Header logo + wordmark | `src/components/image-compressor/ImageCompressor.jsx` |
 | Footer brand line | `src/components/image-compressor/ImageCompressor.jsx` |
 | Intro paragraph | `src/components/image-compressor/UploadScreen.jsx` |
 | ZIP report header | `imageCompressionUtils.js` → `buildReport()` |
 | Clipboard summary header | `imageCompressionUtils.js` → `buildSummaryText()` |
 | ZIP filename prefix | `imageCompressionUtils.js` → `zipFileName()` |
 | Sample badge artwork | `imageCompressionUtils.js` → `renderLogo()` |
-| README logo | `logo.png` (repo root) |
+| README + favicon + header logo | `public/logo.jpg` |
 | Colors, fonts, animations | `src/index.css` → `@theme` block |
 
 Internal CSS classes and element ids use a `pp-` prefix — they are purely internal and safe to leave unchanged.
@@ -558,6 +573,8 @@ See [LICENSE](LICENSE) for the full text.
 <div align="center">
 
 **If ComicCompressor saved you time, consider giving it a ⭐**
+
+[🌐 Live Demo](https://comiccompressor.vercel.app/) · [📦 GitHub](https://github.com/Uganesh1/ComicCompressor)
 
 Built for people who care where every byte goes.
 
