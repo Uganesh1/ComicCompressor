@@ -15,6 +15,8 @@ Upload 50 photos, type **2 MB**, and get a verified result. No servers. No uploa
 ![License](https://img.shields.io/badge/license-MIT-b81e8d?style=flat-square)
 ![Privacy](https://img.shields.io/badge/privacy-100%25--local-10b981?style=flat-square)
 ![PRs](https://img.shields.io/badge/PRs-welcome-d926a9?style=flat-square)
+<!-- Replace `your-username` below with your real GitHub username -->
+![Visitors](https://komarev.com/ghpvc/?username=uganesh-comic-compressor&label=Visitors&style=flat-square&color=b81e8d)
 
 [**Live Demo**](https://your-project.vercel.app) · [Report a Bug](../../issues) · [Request a Feature](../../issues)
 
