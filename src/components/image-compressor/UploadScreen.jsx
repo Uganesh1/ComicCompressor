@@ -123,7 +123,7 @@ function UploadScreen({ onFiles, onSamples, samplesBusy, adding, items, onContin
               }}
               className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-xl bg-stone-900 px-5 text-sm font-semibold text-white transition-all duration-150 hover:bg-stone-700 active:scale-95"
             >
-              <Upload size={16} /> Browse filesasd
+              <Upload size={16} /> Browse files
             </button>
             <button
               type="button"
